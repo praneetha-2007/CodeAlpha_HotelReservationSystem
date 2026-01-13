@@ -1,0 +1,3 @@
+Praneetha,101,Standard,Rs1000
+Praneetha,102,Deluxe,Rs2000
+Praneetha,103,Suite,Rs3000
